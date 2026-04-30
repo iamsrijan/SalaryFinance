@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>UI_Host — Vue 2 Host Application</title>
+
+    <!--
+      Load the UI_X Web Components bundle.
+      This registers <uix-product-card> and <uix-order-summary> as custom elements.
+      The bundle includes its own Vue 3 runtime and Tailwind styles inside Shadow DOM,
+      ensuring zero CSS/JS leak into the Vue 2 host.
+    -->
+    <script src="/uix-components.umd.js"></script>
+  </head>
+  <body>
+    <noscript>
+      <strong>This application requires JavaScript to run.</strong>
+    </noscript>
+    <div id="app"></div>
+  </body>
+</html>
